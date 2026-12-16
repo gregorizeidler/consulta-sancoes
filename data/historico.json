@@ -2719,5 +2719,139 @@
     "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
    }
   ]
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "16:20",
+  "novos": 2401,
+  "removidos": 615,
+  "total": 53927,
+  "nomes": [
+   {
+    "n": "Khadaff Travaldo WHYMS",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Domonick Cordell DELANCY",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Darren Arthur FERGUSON",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Joshua McDonald SCAVELLA",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Riccardo Adolphus DAVIS",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Prince Albert SYMONETTE",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "TOP NOTCH BUILDERS LIMITED",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Samson Robert HIELD",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Alecia Shawjuan BOWE",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Mario Alexander BOWE JR.",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Ricardo MEDINA MARMOLEJO",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Elvis Elkana OLIVER",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Pedro Vincent SMITH",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Sheikh Vashon ELLIS",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Danny DAVIDSON",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Vandyke SEYMOUR",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Raleigh SEYMOUR",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Dwayne Andrew BASSETT",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059"
+   },
+   {
+    "n": "Susana GUTIERREZ AGUIRRE",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059, SDGT"
+   },
+   {
+    "n": "RANCHO ELIZABETH",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059, SDGT"
+   },
+   {
+    "n": "Edgar Ruben BERRELLEZ PELAYO",
+    "f": "ofac",
+    "p": "ILLICIT-DRUGS-EO14059, SDGT"
+   }
+  ]
  }
 ]

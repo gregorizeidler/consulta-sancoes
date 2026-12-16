@@ -1,354 +1,580 @@
 {
- "gerado_em": "2026-11-26T15:52:03-03:00",
- "gerado_em_br": "26/11/2026 as 15:52",
- "total": 52141,
+ "gerado_em": "2026-12-16T16:20:15-03:00",
+ "gerado_em_br": "16/12/2026 as 16:20",
+ "total": 53927,
  "por_fonte": {
-  "ofac": 19629,
+  "ofac": 19618,
   "un": 1008,
-  "eu": 6305,
-  "ceis": 16843,
-  "slavery": 497,
-  "tcu": 699,
-  "bcb": 309,
+  "eu": 8009,
+  "ceis": 16879,
+  "slavery": 495,
+  "tcu": 736,
+  "bcb": 310,
   "ofacns": 393,
-  "uk": 6458
+  "uk": 6479
  },
- "novos_total": 31,
- "removidos_total": 37,
+ "novos_total": 2401,
+ "removidos_total": 615,
  "novos": [
   {
-   "n": "ОБ УЗТМ-КАРТЭКС",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215318"
-  },
-  {
-   "n": "ООО ЛАГГАР ПРО",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215331"
-  },
-  {
-   "n": "Open joint stock company “Oborontest”",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215338"
-  },
-  {
-   "n": "АО Углеметбанк",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215350"
-  },
-  {
-   "n": "Общество с Ограниченной Ответственностью “КБ ЛИС”",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215359"
-  },
-  {
-   "n": "Непубличное Акционерное общество “Калмыцкая Нефтегазовая Компания”",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215375"
-  },
-  {
-   "n": "“Beget” LLC",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215382"
-  },
-  {
-   "n": "Акционерное общество “Пергам Инжиниринг”",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215386"
-  },
-  {
-   "n": "JSC Pavlik",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215391"
-  },
-  {
-   "n": "Uralmashplant JSC",
-   "f": "eu",
-   "t": "entidade",
-   "p": "IRN",
-   "i": "eu-215407"
-  },
-  {
-   "n": "JSC \"Realist Bank\"",
-   "f": "eu",
-   "t": "entidade",
-   "p": "UKR",
-   "i": "eu-215415"
-  },
-  {
-   "n": "RC DISTRIBUIDORA LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-19363089d4d9e03ef6ea032ac26431f2"
-  },
-  {
-   "n": "ONCOMED DISTRIBUDORA DE MEDICAMENTOS E IMPORTACAO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-2d5f8804f759e7ab17e34c71943538f4"
-  },
-  {
-   "n": "TRANSMASSEI TRANSPORTE & LOGÍSTICA LTDA.",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-5111ba2ef478fe5a0e648d587bd2df0a"
-  },
-  {
-   "n": "CONSTRUTORA ASTRAL LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-7a82f4c4fc4e59bc7923021356716ceb"
-  },
-  {
-   "n": "SANSIM SERVICOS MEDICOS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-7d2c0ffbcab49d536232b3ab2bcafbde"
-  },
-  {
-   "n": "WORK DISTRIBUIDORA E SERVICO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-9c5e2996e8fbf3cbd257984388e6163f"
-  },
-  {
-   "n": "RD7 SOLUÇÕES E COMÉRCIO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-9e53bcc365254f3fc166139f17109f7b"
-  },
-  {
-   "n": "ATLAS ENGENHARIA E PLANEJAMENTO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-a393ff685630d652266af19d543ab5f2"
-  },
-  {
-   "n": "CONSTRUMAIA ENGENHARIA E PROJETOS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-a66fc03b3a999a77c8836a97e6e1ce1c"
-  },
-  {
-   "n": "VIGÍLIA BRASIL SERVIÇOS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-b984f58f47c0714d857416b96eec56ca"
-  },
-  {
-   "n": "ASM CONSTRUTORA LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-bf0376d6bfe621129a67806074f8183b"
-  },
-  {
-   "n": "JEAN DANILO DE FARIA COMERCIO DE AGUA E GLP LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-c93fbb636449f7091025ee7897b53fb3"
-  },
-  {
-   "n": "FRANCA 303 LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-c9bc3ac6186c14a30dd0bff1936faa99"
-  },
-  {
-   "n": "FMA PRODUTOS E SERVICOS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-cb9e1f87fc84f88af5c775e93f8f26a2"
-  },
-  {
-   "n": "ELIZABETH DOS SANTOS PINHEIRO",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-e021e5a2297ca59b85584d6dfb8c9b3e"
-  },
-  {
-   "n": "LRA ENGENHARIA LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-e0e303e111ae5da167905d24f27a004c"
-  },
-  {
-   "n": "TIAGO ALVARO GOMES DE OLIVEIRA",
-   "f": "ceis",
+   "n": "Khadaff Travaldo WHYMS",
+   "f": "ofac",
    "t": "pessoa",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-e5b224978f52d0ce62862ebd74346858"
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56444"
   },
   {
-   "n": "E D MARTINS DE OLIVEIRA E CIA LTDA",
-   "f": "ceis",
+   "n": "Domonick Cordell DELANCY",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56522"
+  },
+  {
+   "n": "Darren Arthur FERGUSON",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56523"
+  },
+  {
+   "n": "Joshua McDonald SCAVELLA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56524"
+  },
+  {
+   "n": "Riccardo Adolphus DAVIS",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56525"
+  },
+  {
+   "n": "Prince Albert SYMONETTE",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56526"
+  },
+  {
+   "n": "TOP NOTCH BUILDERS LIMITED",
+   "f": "ofac",
    "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-f63ac7b8d9ec56cba817e23e23f19be5"
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56528"
   },
   {
-   "n": "EDER LUIZ MARTINS JUNIOR 11019152699",
-   "f": "ceis",
+   "n": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+   "f": "ofac",
    "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-f8d4d140673d4c3d74bbc558911769a8"
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56529"
   },
   {
-   "n": "IMO 8027705",
-   "f": "uk",
+   "n": "Samson Robert HIELD",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56530"
+  },
+  {
+   "n": "Alecia Shawjuan BOWE",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56531"
+  },
+  {
+   "n": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56532"
+  },
+  {
+   "n": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56533"
+  },
+  {
+   "n": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56534"
+  },
+  {
+   "n": "Mario Alexander BOWE JR.",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56652"
+  },
+  {
+   "n": "Ricardo MEDINA MARMOLEJO",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56653"
+  },
+  {
+   "n": "Elvis Elkana OLIVER",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56654"
+  },
+  {
+   "n": "Pedro Vincent SMITH",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56732"
+  },
+  {
+   "n": "Sheikh Vashon ELLIS",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56734"
+  },
+  {
+   "n": "Danny DAVIDSON",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56736"
+  },
+  {
+   "n": "Vandyke SEYMOUR",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56738"
+  },
+  {
+   "n": "Raleigh SEYMOUR",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56739"
+  },
+  {
+   "n": "Dwayne Andrew BASSETT",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059",
+   "i": "ofac-56741"
+  },
+  {
+   "n": "Susana GUTIERREZ AGUIRRE",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-58877"
+  },
+  {
+   "n": "RANCHO ELIZABETH",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-58878"
+  },
+  {
+   "n": "Edgar Ruben BERRELLEZ PELAYO",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-58994"
+  },
+  {
+   "n": "Alberto CABALLERO BROUSSET",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-58995"
+  },
+  {
+   "n": "Daniel ESPERON OTERO",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-58996"
+  },
+  {
+   "n": "CUSTODIA REVENUE",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-58998"
+  },
+  {
+   "n": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59000"
+  },
+  {
+   "n": "KVY LA CRUZ, S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59001"
+  },
+  {
+   "n": "SERVICIOS DLMAR, S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59002"
+  },
+  {
+   "n": "VACACIONES VG, S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59003"
+  },
+  {
+   "n": "Omer Farooq BUTT",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "IRAN-EO13902",
+   "i": "ofac-59177"
+  },
+  {
+   "n": "Roberto MEDRANO PALOMERA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59190"
+  },
+  {
+   "n": "Gabriel CUEVA COVARRUBIAS",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59191"
+  },
+  {
+   "n": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59192"
+  },
+  {
+   "n": "SIDERCO S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59193"
+  },
+  {
+   "n": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59194"
+  },
+  {
+   "n": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59195"
+  },
+  {
+   "n": "Raul MORIN FLORES",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59196"
+  },
+  {
+   "n": "Jose Antonio MACHUCA BAILON",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59197"
+  },
+  {
+   "n": "Fernando Antonio OLAZABA RAZO",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59198"
+  },
+  {
+   "n": "Jose Manuel ROJAS GARCIA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59199"
+  },
+  {
+   "n": "Jose Ranferi MURILLO PINEDA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59200"
+  },
+  {
+   "n": "Eduardo ARELLANO SANCHEZ",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59201"
+  },
+  {
+   "n": "Ranferi Eduardo MURILLO PINEDA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59202"
+  },
+  {
+   "n": "Hector Ivan MACHAIN CHAVARIN",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59204"
+  },
+  {
+   "n": "Virginio CONEJO CHAVEZ",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59205"
+  },
+  {
+   "n": "Conrrado GARCIA ROJAS",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59206"
+  },
+  {
+   "n": "Maclovio DOMINGUEZ AGRAZ",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59207"
+  },
+  {
+   "n": "Carlos Vidal MEZA ESPINOSA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59208"
+  },
+  {
+   "n": "Salvador Ulises PARRA MARMOLEJO",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59209"
+  },
+  {
+   "n": "Jorge Luis ISIORDIA MARQUEZ",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59210"
+  },
+  {
+   "n": "Martin LARIOS GARCIA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59211"
+  },
+  {
+   "n": "Edgar Eduardo MARMOLEJO CARMONA",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59212"
+  },
+  {
+   "n": "Nicolas RIVERA NAVARRO",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "ILLICIT-DRUGS-EO14059, SDGT",
+   "i": "ofac-59213"
+  },
+  {
+   "n": "SAPPHIRE MARITIME LTD",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "IRAN-EO13902",
+   "i": "ofac-59310"
+  },
+  {
+   "n": "Mykhailo IVANOV",
+   "f": "ofac",
+   "t": "pessoa",
+   "p": "IRAN-EO13902",
+   "i": "ofac-59311"
+  },
+  {
+   "n": "HAO FAN",
+   "f": "ofac",
    "t": "embarcacao",
-   "p": "Libya (Sanctions)",
-   "i": "uk-LIB0080"
+   "p": "IRAN-EO13902",
+   "i": "ofac-59312"
+  },
+  {
+   "n": "POWERFUL SUPER LIMITED",
+   "f": "ofac",
+   "t": "entidade",
+   "p": "IRAN-EO13902",
+   "i": "ofac-59314"
   }
  ],
  "removidos": [
-  "ceis-NK-6DxLYbQqjtbQ4nENXJBDHH",
-  "ceis-br-ceis-0a55204ac9ef8aa47295b2f0398c3bce",
-  "ceis-br-ceis-1e2823f2ca1913043be6ad2a87d7dece",
-  "ceis-br-ceis-1f6d8ec077b204ec07d48dbdb45e84ff",
-  "ceis-br-ceis-2d6786a383d1190622190a44f8cc83bd",
-  "ceis-br-ceis-3bee896c0ddf2b0904ccb0d0d6047b35",
-  "ceis-br-ceis-44749e66b4b15398e13d73d1cceefcb1",
-  "ceis-br-ceis-48a781414c922626b3c6f806ef69574f",
-  "ceis-br-ceis-4f5a5503696c181d37c744195bd1fd8a",
-  "ceis-br-ceis-573c13ae9b2e1963a3cc29e40ccdd45e",
-  "ceis-br-ceis-595474b6fc1a6dd2ead2ab9b467ec02b",
-  "ceis-br-ceis-6018a7272a6075ac6f8f80b6645360cc",
-  "ceis-br-ceis-6daca374d0a05d9be40d40a76add7a42",
-  "ceis-br-ceis-6dd06716448d039df6a7e4cd8e968ab5",
-  "ceis-br-ceis-70a02a2210fa78e901b23b3059f357fa",
-  "ceis-br-ceis-7d7f313249cf7524da7b2bc0247d95f6",
-  "ceis-br-ceis-81aaed1240f309ae09540ac1fe0f4581",
-  "ceis-br-ceis-9244d5fad16284e24fc419aa15eacfe5",
-  "ceis-br-ceis-a0c737bab8641f7123100ccbec4e97cc",
-  "ceis-br-ceis-b8c3b54c7fdba9676ecb11f39bccbe55",
-  "ceis-br-ceis-bb5a6a36057676ef94f5ac6ad75c4d9f",
-  "ceis-br-ceis-c1687f590aebde5db45436a08ccef65e",
-  "ceis-br-ceis-dd30cae410b05a11f332daf7e3670fdd",
-  "ceis-br-ceis-e2d2fff198046bf8a7a4d574e2ef3c77",
-  "ceis-br-ceis-f66414b021dd8e53aa1366ae0826f7cb",
-  "ceis-br-ceis-fe95e77e5a6466ed6fb47b5bc9a93bbf",
-  "eu-183460",
-  "eu-183483",
-  "eu-184224",
-  "eu-184232",
-  "eu-184238",
-  "eu-184275",
-  "eu-184314",
-  "eu-184479",
-  "eu-184517",
-  "tcu-NK-K2xMkSBAcGeQpvgPKWzess",
-  "tcu-br-cpf-42492416453"
+  "bcb-br-cpf-029-031",
+  "bcb-br-cpf-037-983",
+  "ceis-NK-EGBgYf6TKHFxmzwiChLKKN",
+  "ceis-NK-K2xMkSBAcGeQpvgPKWzess",
+  "ceis-NK-jHJouYrsQGTLvzy9bab2cR",
+  "ceis-Q23904977",
+  "ceis-Q24691902",
+  "ceis-Q9013783",
+  "ceis-br-ceis-00209ed0c3188902498461aec4c3a267",
+  "ceis-br-ceis-009964e09847494a653a30e2175ed335",
+  "ceis-br-ceis-0254b906f7f645e29630e1bf10f43023",
+  "ceis-br-ceis-03222b0ff11dff4d073e93b2506f2288",
+  "ceis-br-ceis-035e63dc4b76ff6faf358a681a04e410",
+  "ceis-br-ceis-03712217db9bc62bd09f5b40bd79930f",
+  "ceis-br-ceis-03ab112abfe583e6077e7ed72ab520be",
+  "ceis-br-ceis-03cc9f7d4c4f5bf7eb5dfd10c2097318",
+  "ceis-br-ceis-041bede0affd6b1b7f14c3ab6a855151",
+  "ceis-br-ceis-0501c41f3b9cdcee537b8319058e7679",
+  "ceis-br-ceis-06bc2fa962662143dc95cbd65b71ece1",
+  "ceis-br-ceis-06c45aee0b9c56a115b9fd597cb7aaf6",
+  "ceis-br-ceis-06c4a3c5aad8cbc3a6ffe4e0c61a2bd9",
+  "ceis-br-ceis-091b29511dfa57f92b461defd2115dae",
+  "ceis-br-ceis-093640269c87409fd239b2413339c5aa",
+  "ceis-br-ceis-0953b02af7c8109ba52cc1f26c040e25",
+  "ceis-br-ceis-09c6bc38344cf7f76fb67783a8b9102e",
+  "ceis-br-ceis-0b22e0ebfe581f67caff232a3d21a2d0",
+  "ceis-br-ceis-0b846f75f2a5d2798ef45b32db3ac78d",
+  "ceis-br-ceis-0c09d0a5413c57de6dc7918cae436053",
+  "ceis-br-ceis-0d1295923276b2d07ba57eb7ed3d7c84",
+  "ceis-br-ceis-0d7522e87ed26c765b28a39f2e88fadc",
+  "ceis-br-ceis-0eb72497e0e51631cbe1c096c4b88868",
+  "ceis-br-ceis-0f729031447b8714f3f4c66bdd95e80d",
+  "ceis-br-ceis-10890e5a20fcc8260dd523a0af329ac4",
+  "ceis-br-ceis-10a0e95946ea40c7b993c223feb8668a",
+  "ceis-br-ceis-1134fc83838f14cf33d91e51718006b6",
+  "ceis-br-ceis-11c099f8b38b82b29a9051697c365e40",
+  "ceis-br-ceis-120b3c0f45cd9932962755f9c6da3e49",
+  "ceis-br-ceis-1212f9bcdcab15f3f5baeeb12b841827",
+  "ceis-br-ceis-121e39530a38ded1140abf803058f032",
+  "ceis-br-ceis-12e22120d6265f0f661cd684e1048d9c",
+  "ceis-br-ceis-13aa3f7808f4e1c50afc448456989e9a",
+  "ceis-br-ceis-13f9c0a9ce5c6f9be5ec8a6458b6ccda",
+  "ceis-br-ceis-144f90bcfc2679365de56c18d3f5764c",
+  "ceis-br-ceis-1450de7930bb85fae4eb16f621a0f137",
+  "ceis-br-ceis-15419f2938b13d26d6fc65b8e83144d4",
+  "ceis-br-ceis-15572a64bf96cf4f4fe285186d5ca3a6",
+  "ceis-br-ceis-157f8b3caed77219eb1d064108708320",
+  "ceis-br-ceis-16b1aa40ed70c20f3c504b5bfae113d6",
+  "ceis-br-ceis-1722889bd0c55b1aebfe14e320bae0e2",
+  "ceis-br-ceis-174315f3272d1c9c32e07948233a6de4",
+  "ceis-br-ceis-1831d8adb64bbabb799159adbaeb5fcd",
+  "ceis-br-ceis-18e46aaecd83bc13c4d4c7103a0c902d",
+  "ceis-br-ceis-194c9b3e5afe141e00b12edd941e294c",
+  "ceis-br-ceis-19acf7835d339d95197bfabf41df6842",
+  "ceis-br-ceis-19e60ddf468ff9b1337669410b43ff0e",
+  "ceis-br-ceis-1a85d316e7a05d806c12e331da13d020",
+  "ceis-br-ceis-1aeae26660b1eee5569b8c4723c85718",
+  "ceis-br-ceis-1c983e1d8a79fbfe0345a66d3c63238d",
+  "ceis-br-ceis-1e1a791df94bf34339727f415dae9cf5",
+  "ceis-br-ceis-1e7cf51ee54ff40d770d628f5245e5ab"
  ],
  "tamanho_fontes_bytes": {
-  "ofac": 29657739,
-  "un": 2182296,
-  "eu": 26067166
+  "ofac": 29689402,
+  "un": 2186460,
+  "eu": 32532294
  },
  "primeira_carga": false,
  "fontes_info": {
   "ofac": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "oficial",
-   "registros": 19629,
-   "bytes": 29657739,
-   "sha256": "6ffb23f8c0b92518f15317010ec1d41a96bda876760690e5c76da8f38221e0a9"
+   "registros": 19618,
+   "bytes": 29689402,
+   "sha256": "64d8775bc27d7a81960410211359652771a6aebeac735d8388b37e4cc092becf"
   },
   "un": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "oficial",
    "registros": 1008,
-   "bytes": 2182296,
-   "sha256": "8ef5ce663ae65ef0df19533d744e8c7a9cb68c5f974d944086cc777539818ef2"
+   "bytes": 2186460,
+   "sha256": "0a647a54e22b483bc602889acbff278abf310786c71ad96b7ec9adabddac79aa"
   },
   "eu": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "oficial",
-   "registros": 6305,
-   "bytes": 26067166,
-   "sha256": "548a8c991821e2faa32f72dd341a828e14dc5d927d06ba99c7eccef8613869e9"
+   "registros": 8009,
+   "bytes": 32532294,
+   "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a"
   },
   "ofacns": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "oficial",
    "registros": 393,
    "bytes": 1078429,
-   "sha256": "49e9298019d06631a29adf6a6726009c5da3c7b2ed4a71e86ba7e7d3d9422378"
+   "sha256": "0a455d7ac097f4bed763bd93352b03098bcbd0fcc30c6eb1209f9445e4dc08be"
   },
   "uk": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "oficial",
-   "registros": 6458,
-   "bytes": 22229727,
-   "sha256": "872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323"
+   "registros": 6479,
+   "bytes": 22312240,
+   "sha256": "93e319adacd66cf0a92293a7a33e9fdf74cabf3d7b67360e8cb802bda1c3a2dd"
   },
   "ceis": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "espelho",
-   "registros": 16843,
-   "bytes": 22831152,
-   "sha256": "474a5d86f0c45b9ba56239ff35c3bb4099198ded4cb40f2f7ff54ae012232456"
+   "registros": 16879,
+   "bytes": 22664357,
+   "sha256": "aa7b81fa40235284bbb1e9c65f5ef4a735a3386ef23fff755ec650c182db6c98"
   },
   "slavery": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "espelho",
-   "registros": 497,
-   "bytes": 149759,
-   "sha256": "8c246a5dcb9575d43ba0ec42010054bdab2d676a40f45a8ed6763be5f61c490a"
+   "registros": 495,
+   "bytes": 149285,
+   "sha256": "c759c08a58488e506ef8770abad29b0a8c79e16636408c7c64c7d944b40a6607"
   },
   "tcu": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "espelho",
-   "registros": 699,
-   "bytes": 367826,
-   "sha256": "cb686027461d73eb4103b352f62c7bd8105e0460b3bcf61806fd88c89f50a633"
+   "registros": 736,
+   "bytes": 383716,
+   "sha256": "a01b27a5f457ce2218020f7ee52b07ce5fba185120285e0d16b8c6b5c70ea4b6"
   },
   "bcb": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "espelho",
-   "registros": 309,
-   "bytes": 69248,
-   "sha256": "752191f4678cd8f159e88d20c4979e0d75bb43c30ce03e39cc6731b4bb1753c2"
+   "registros": 310,
+   "bytes": 69455,
+   "sha256": "e44b9ed7b1304566d663290eea3d7721e739d85f7833ee256b1f82471fea28a3"
   },
   "pep": {
-   "carregado_em": "2026-11-26",
+   "carregado_em": "2026-12-16",
    "origem": "espelho",
-   "registros": 106405,
-   "bytes": 24678259,
-   "sha256": "6ae251c5440f92cc736c4124dcc083ebae2d7828b7eeb6eb45343b6ace7346de"
+   "registros": 106392,
+   "bytes": 24675250,
+   "sha256": "a6cd43777ed0c62905920d0bddbc021d259e8c4b981900f17f9e39d6f1bc5c84"
   }
  },
  "avisos": []
