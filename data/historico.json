@@ -3121,5 +3121,139 @@
     "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
    }
   ]
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "11:53",
+  "novos": 63,
+  "removidos": 42,
+  "total": 53899,
+  "nomes": [
+   {
+    "n": "Gustavo Renan ROCA SANCHEZ",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "Yuri CORONA CHAVEZ",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "Roy Luis RECIO CARBAJAL",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "Iltaph KHALIQ",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "MULTISERF TRADE SA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "Leonor de los Dolores ESTRADA JIMENEZ",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "INTERAUDIT SA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "CONSULTORIA ECONOMICA CANEC SA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "CENTRO INTERNACIONAL DE LA HABANA SA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "SOCIEDAD MERCANTIL ALBUS SA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "SUMAI SA",
+    "f": "ofac",
+    "p": "CUBA-EO14404"
+   },
+   {
+    "n": "SHANGHAI BREEZE SHIPPING CO LTD",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "Gangaikondan Ramasubramaniyan KRISHNAMURTHI",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "MANIAC MURDER CULT",
+    "f": "ofac",
+    "p": "FTO, SDGT"
+   },
+   {
+    "n": "U M KHONA AND CO",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "Harsh Jayant LAPSIA",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "Jayant Laxmichand LAPSIA",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "SARMAYEH BONYAN FARAD COMPANY",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "BHD DIS TICARET ANONIM SIRKETI",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "ARYA POLIMER NIKAN MEHR CO",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   },
+   {
+    "n": "EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI",
+    "f": "ofac",
+    "p": "IRAN-EO13846"
+   }
+  ]
  }
 ]
