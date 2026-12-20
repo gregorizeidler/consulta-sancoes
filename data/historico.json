@@ -3255,5 +3255,39 @@
     "p": "IRAN-EO13846"
    }
   ]
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "12:05",
+  "novos": 5,
+  "removidos": 5,
+  "total": 53899,
+  "nomes": [
+   {
+    "n": "Metalúrgica Perpétuo Socorro Ltda.",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "CTU SECURITY LLC",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "IRON MOUNTAIN DO BRASIL LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "TK ELEVADORES BRASIL LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "CTU SECURITY LLC",
+    "f": "tcu",
+    "p": "TCU - Empresas Inidôneas"
+   }
+  ]
  }
 ]
