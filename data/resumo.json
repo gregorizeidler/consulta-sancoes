@@ -1,64 +1,58 @@
 {
- "gerado_em": "2026-12-20T12:05:44-03:00",
- "gerado_em_br": "20/12/2026 as 12:05",
- "total": 53899,
+ "gerado_em": "2026-12-21T15:41:49-03:00",
+ "gerado_em_br": "21/12/2026 as 15:41",
+ "total": 53904,
  "por_fonte": {
   "ofac": 19635,
   "un": 1008,
   "eu": 8009,
   "ceis": 16834,
   "slavery": 495,
-  "tcu": 736,
+  "tcu": 741,
   "bcb": 310,
   "ofacns": 393,
   "uk": 6479
  },
  "novos_total": 5,
- "removidos_total": 5,
+ "removidos_total": 0,
  "novos": [
   {
-   "n": "Metalúrgica Perpétuo Socorro Ltda.",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-8WSoebyeVsa5hcY7KbcLLk"
-  },
-  {
-   "n": "CTU SECURITY LLC",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-RofRPrnGYHHgRZw6u32Mxq"
-  },
-  {
-   "n": "IRON MOUNTAIN DO BRASIL LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-SXWYCxXGEJyWRJTJonwhoS"
-  },
-  {
-   "n": "TK ELEVADORES BRASIL LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-kNsPF5HNULEk5wh5YnuHxi"
-  },
-  {
-   "n": "CTU SECURITY LLC",
+   "n": "LUIZ CLAUDIO VIRGINIO DO NASCIMENTO",
    "f": "tcu",
-   "t": "entidade",
-   "p": "TCU - Empresas Inidôneas",
-   "i": "tcu-NK-RofRPrnGYHHgRZw6u32Mxq"
+   "t": "pessoa",
+   "p": "TCU - Pessoas Inabilitadas",
+   "i": "tcu-br-cpf-01929660731"
+  },
+  {
+   "n": "MAYCON ANTONIO PENIZOLO",
+   "f": "tcu",
+   "t": "pessoa",
+   "p": "TCU - Pessoas Inabilitadas",
+   "i": "tcu-br-cpf-05993904682"
+  },
+  {
+   "n": "ALZIRA DE LIMA CARDOZO",
+   "f": "tcu",
+   "t": "pessoa",
+   "p": "TCU - Pessoas Inabilitadas",
+   "i": "tcu-br-cpf-30642183015"
+  },
+  {
+   "n": "MARTHA ITAMARA QUINTO DOS SANTOS",
+   "f": "tcu",
+   "t": "pessoa",
+   "p": "TCU - Pessoas Inabilitadas",
+   "i": "tcu-br-cpf-86343700544"
+  },
+  {
+   "n": "VANILDO INOCENCIO",
+   "f": "tcu",
+   "t": "pessoa",
+   "p": "TCU - Pessoas Inabilitadas",
+   "i": "tcu-br-cpf-88634566900"
   }
  ],
- "removidos": [
-  "ceis-br-ceis-24ca820b7a9de63210d9ba657ac07f29",
-  "ceis-br-ceis-778a2aeff2081394122538b9f3d963ce",
-  "ceis-br-ceis-d2286096c85baa035625caad43d28ade",
-  "ceis-br-ceis-d73ceca6486d439a77c46f9c1d05e8c1",
-  "tcu-br-tcu-debar-651c6ea09db049ee260e475f208"
- ],
+ "removidos": [],
  "tamanho_fontes_bytes": {
   "ofac": 29717514,
   "un": 2186460,
@@ -67,79 +61,75 @@
  "primeira_carga": false,
  "fontes_info": {
   "ofac": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "oficial",
    "registros": 19635,
    "bytes": 29717514,
    "sha256": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873"
   },
   "un": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "oficial",
    "registros": 1008,
    "bytes": 2186460,
    "sha256": "0469c9fccb72ab53b9b5acb2197ca191f7e8d732295350ac7180391491c02538"
   },
   "eu": {
-   "carregado_em": "2026-12-16",
-   "origem": "cache",
+   "carregado_em": "2026-12-21",
+   "origem": "oficial",
    "registros": 8009,
    "bytes": 32532294,
    "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a"
   },
   "ofacns": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "oficial",
    "registros": 393,
    "bytes": 1078429,
    "sha256": "723ed2bb72f22e906ab307504339f3c08fdd49e536842720ee0e30ebf577d054"
   },
   "uk": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "oficial",
    "registros": 6479,
    "bytes": 22313055,
    "sha256": "414fc0ca0920d9c827e57f9c99904de99b3ad238ac600ed012267a6a761331fa"
   },
   "ceis": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "espelho",
    "registros": 16834,
    "bytes": 22589067,
-   "sha256": "5d82f2d9fd5f81c55cad23420f72f2062da1815ddfd129fb835fcb284f06c2bb"
+   "sha256": "28f9d7ce4d3a66c2286991f1bedaf1b65bb37e197c1e6057f2ee645d4ba82ad3"
   },
   "slavery": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "espelho",
    "registros": 495,
    "bytes": 149285,
    "sha256": "e59ca3f40eed6b558c1af3fd8be6e46fc2f88368c857ce46b5f0a4967b600c37"
   },
   "tcu": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "espelho",
-   "registros": 736,
-   "bytes": 384477,
-   "sha256": "daa9e1835d57596cd81f790a001c330877b486fec821201fd17838390191a76e"
+   "registros": 741,
+   "bytes": 386916,
+   "sha256": "ab52dd2d5a048f61b2104cdd9b060ac3520d497a37e8100227141b49cf19734c"
   },
   "bcb": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "espelho",
    "registros": 310,
    "bytes": 69455,
-   "sha256": "e4a75ea57cc17d5d55120321dba60959254a4def441c238c209716bebce49f11"
+   "sha256": "ecc94191fffd8d235e2c25519659e8dbe8bcf478294326525ae15e7eb2f0c9f9"
   },
   "pep": {
-   "carregado_em": "2026-12-20",
+   "carregado_em": "2026-12-21",
    "origem": "espelho",
    "registros": 106392,
    "bytes": 24675250,
    "sha256": "a6cd43777ed0c62905920d0bddbc021d259e8c4b981900f17f9e39d6f1bc5c84"
   }
  },
- "avisos": [
-  "eu (oficial): download falhou: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
-  "eu: usando o arquivo da carga anterior",
-  "eu: dados de 16/12 (nao foi possivel atualizar hoje)"
- ]
+ "avisos": []
 }
