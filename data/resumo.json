@@ -1,233 +1,106 @@
 {
- "gerado_em": "2026-12-24T13:12:19-03:00",
- "gerado_em_br": "24/12/2026 as 13:12",
- "total": 53892,
+ "gerado_em": "2026-12-25T13:18:42-03:00",
+ "gerado_em_br": "25/12/2026 as 13:18",
+ "total": 53881,
  "por_fonte": {
   "ofac": 19635,
   "un": 1008,
   "eu": 8009,
-  "ceis": 16828,
-  "slavery": 495,
+  "ceis": 16819,
+  "slavery": 493,
   "tcu": 736,
   "bcb": 310,
   "ofacns": 393,
   "uk": 6478
  },
- "novos_total": 28,
- "removidos_total": 14,
+ "novos_total": 9,
+ "removidos_total": 20,
  "novos": [
   {
-   "n": "MADEIRAS SILVA LTDA",
+   "n": "K D F DOS SANTOS CONSTRUTORA LTDA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-0002f43142fd303bd9ed983924de31ea"
+   "i": "ceis-br-ceis-1344353eb7671749ff83e03b2712c948"
   },
   {
-   "n": "RESOLVE SUPPLY COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA",
+   "n": "LUCAS O. SANTOS LTDA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-055e05f901d7d6021dc16aea84de4974"
+   "i": "ceis-br-ceis-36be31fc5f6c7163277d024d7e47a7d1"
   },
   {
-   "n": "P EQUIPAMENTOS E SERVICO LTDA.",
+   "n": "LC- COMERCIO DE EQUIPAMENTOS ODONTOLÓGICOS",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-0c17e2a507ab9c2a38290543b7576a39"
+   "i": "ceis-br-ceis-47ca84dd33a4417fd37e65b01e2c5d12"
   },
   {
-   "n": "31.834.899 CLARK JEAN MARTINS GENU",
+   "n": "KAIROS SEGURANCA LTDA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-0ed90eaa727150628fafd0aecdc1f504"
+   "i": "ceis-br-ceis-ab7cc4af8f384c6c6d932da72e776e3d"
   },
   {
-   "n": "TAL COMERCIO, REPRESENTACOES , PRODUCAO E ATIVIDADES DE CONSULTORIA LTDA",
+   "n": "62.575.548 PEDRO HENRIQUE ALBUQUERQUE BARBOSA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-11a3cc03d265f1a17d5071e282dc1b4b"
+   "i": "ceis-br-ceis-afcfdbb488abbd01610bd6b8d0ad7c1c"
   },
   {
-   "n": "YMS DISTRIBUIDORA DE PRODUTOS",
+   "n": "FJS DISTRIBUIDORA DE MATERIAIS E EQUIPAMENTOS HOSPITALARES E ODONTOLOGICO",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-2e26f931294f37701c57a9133c6d8648"
+   "i": "ceis-br-ceis-c05d24fa121361760f20e1ce201df9d8"
   },
   {
-   "n": "LITORAL ENGENHARIA E CONSTRUCOES EIRELI",
+   "n": "MP IMPORTACAO, EXPORTACAO, PRODUTOS E SERVICOS LTDA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-323d18b57be647981c59db6c149e9180"
+   "i": "ceis-br-ceis-ddcfdd36ba99ac9e9737f778fda81134"
   },
   {
-   "n": "TECHMED DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA",
+   "n": "COSAMPA CONSTRUCOES LTDA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-3daf2d7f7c5f048dcd5cc8828ac5e116"
+   "i": "ceis-br-ceis-de5a0dbe6131d6ecbffe27a1805fbed6"
   },
   {
-   "n": "LUAL ENGENHARIA E SERVIÇOS LTDA",
+   "n": "R1 TECNOLOGIA",
    "f": "ceis",
    "t": "entidade",
    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-516cebcb585dc8550134c885bcd78e1d"
-  },
-  {
-   "n": "ACCORD FARMACEUTICA LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-569930f41a6e363a2694254089fc09b9"
-  },
-  {
-   "n": "JM YOUNGEST COMERCIO E SERVICOS DE INTERMEDIACAO LTDA.",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-5b7d768ede5bd82f0a0bb567fc4e79bc"
-  },
-  {
-   "n": "AC DISTRIBUIDORA IMPORTACAO E EXPORTACAO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-7f37d780e5f6f410424e67a0332fe2e8"
-  },
-  {
-   "n": "INSTITUTO DE DIGNIDADE E DESENVOLIMENTO SOCIAL",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-854a29bb1e52d07eaa40586d74998278"
-  },
-  {
-   "n": "DF EMPREITEIRA LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-9e82faa6b8f60bd8e2da740c4b7f0736"
-  },
-  {
-   "n": "EXISTUSMED COMÉRCIO DE PRODUTOS MÉDICO HOSPITALARES LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-a77f54dec8f144f3733c1f57cc2a5d49"
-  },
-  {
-   "n": "INDUZ COMEX LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-aa63759b303b997daa1d3b9aefa69e08"
-  },
-  {
-   "n": "DDSL CONSTRUTORA INCORPORADORA LTDA.",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-aa763395c3af3be6a05cc1e0bfc7656a"
-  },
-  {
-   "n": "CONSTRUTORA LMS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-aaf652f0ae4e91511755c9a51c106db3"
-  },
-  {
-   "n": "MEGA SUL CONCRETOS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-ad6e3a1fe860e62bde6dfb1bab578e6a"
-  },
-  {
-   "n": "KOALA SYSTEM INDUSTRIA E COMERCIO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-ae1294485282e013b667b74ecc7ef96f"
-  },
-  {
-   "n": "TI-N ENGENHARIA LTDA.",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-b179603aa66afdaf3a4dc81da1c91c08"
-  },
-  {
-   "n": "HOCH ENGENHARIA LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-b29a8ab914e1770dd23139aa8baf37b8"
-  },
-  {
-   "n": "TEKKANO COMERCIAL LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-bd07bed65bdbe9be6b4651bc5a0a4679"
-  },
-  {
-   "n": "50388569 LEONARDO FABRICIO DA SILVA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-c95089cdf40bb881300b4c6087fc7b5d"
-  },
-  {
-   "n": "CASSOL CENTER TEXTIL LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-cca96c84fc904fbbf7fdb25f34713ce6"
-  },
-  {
-   "n": "MORIYAH GESTAO QUIMICA E AMBIENTAL LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-d1ac844ef25f80a6969f7e5cfe8b58aa"
-  },
-  {
-   "n": "FLARE COMÉRCIO VAREJO E ATACADO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-fa8f8d0f6ff2b36ddcc5545ef85f1b87"
-  },
-  {
-   "n": "IRMAOS ANJOS LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-br-ceis-fab43a8a1d52bc999b4ee5e5e8a0fea9"
+   "i": "ceis-br-ceis-df6d098d20559de3135228ea115ae1ba"
   }
  ],
  "removidos": [
-  "ceis-br-ceis-15cdc4f0ffb66031cb347c8a62f2ef4f",
-  "ceis-br-ceis-3c7c2de277c2ece806d6b16c23ad29c5",
-  "ceis-br-ceis-52b083c6179330e652fa476f9c778968",
-  "ceis-br-ceis-534975dfd20baef1e6e0cbaa3f4dd868",
-  "ceis-br-ceis-70c820a80397754a131fd03182129f6f",
-  "ceis-br-ceis-77b6c1697209d904d22d9598022a9a77",
-  "ceis-br-ceis-83ef4247f231594bf668d30fabf06f49",
-  "ceis-br-ceis-af8c24b50ac531e9c33d14fd804223b1",
-  "ceis-br-ceis-ba56a92b4ac580db02f8d9e992b5bf3d",
-  "ceis-br-ceis-bbb50dca35a20e32d56b6f77a320592a",
-  "ceis-br-ceis-c852753839d9376136082aefb7a303fd",
-  "ceis-br-ceis-e275450fa7b469020c8f502b9ae5b09b",
-  "ceis-br-ceis-f897def147aa5b2332a4aac791f35105",
-  "ceis-br-ceis-fe722428a5789cca99743efe1d90b816"
+  "ceis-br-ceis-04951fa0cee6aa22dc860ceb795fe2d4",
+  "ceis-br-ceis-20cb360f51425bfc32a3412d4b018c87",
+  "ceis-br-ceis-422dae66ee86d296763d61cabfacb114",
+  "ceis-br-ceis-6926cb3f570147aa85a79497cf5117f2",
+  "ceis-br-ceis-7ac429d1d4236ca3f672a39e44cc2be6",
+  "ceis-br-ceis-889522308b44979c38f44fb003002fce",
+  "ceis-br-ceis-8a79e1662a60e78d14020f1d41985a3d",
+  "ceis-br-ceis-8e32f1b61b151e0769ba49ca1e14284e",
+  "ceis-br-ceis-97fa5a12d93c04ff4d14a3c4a01e32e2",
+  "ceis-br-ceis-a534e5c27e02a7f98dd1d3a41ab9ae31",
+  "ceis-br-ceis-b4496a8254803f3601787fe3724c7778",
+  "ceis-br-ceis-b7c879d0c60aa2d7e5b12a189e974d8c",
+  "ceis-br-ceis-b7ff12b64d3dbb1fd83ec6565ad06bbb",
+  "ceis-br-ceis-d681855e1e55025913edc6f70861868b",
+  "ceis-br-ceis-d7073287af9ae7a781fad7cd42331a3a",
+  "ceis-br-ceis-deabf2e87a99dc841427d52b38bd8d1f",
+  "ceis-br-ceis-e546b347849d781cd7583b9394c5af1a",
+  "ceis-br-ceis-ea68e8393a76abd421c551710ec0641c",
+  "slavery-br-cnpj-42198516000132",
+  "slavery-br-cnpj-50484030000199"
  ],
  "tamanho_fontes_bytes": {
   "ofac": 29717514,
@@ -237,70 +110,70 @@
  "primeira_carga": false,
  "fontes_info": {
   "ofac": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "oficial",
    "registros": 19635,
    "bytes": 29717514,
    "sha256": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873"
   },
   "un": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "oficial",
    "registros": 1008,
    "bytes": 2186710,
-   "sha256": "5a20910bce1245979a454e1e03bdabc2901f7b5912a30948e3b5b35222d53895"
+   "sha256": "a7600654fa73c0047349fdf16acd4b4a7a51bbae101a8ce85676759b3fc9c5c3"
   },
   "eu": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "oficial",
    "registros": 8009,
    "bytes": 32532294,
    "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a"
   },
   "ofacns": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "oficial",
    "registros": 393,
    "bytes": 1078429,
    "sha256": "723ed2bb72f22e906ab307504339f3c08fdd49e536842720ee0e30ebf577d054"
   },
   "uk": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "oficial",
    "registros": 6478,
    "bytes": 22310514,
    "sha256": "47e22a93a4c0a02212d40941bd51278aca307fc8b91b6397f925455a66f41fc0"
   },
   "ceis": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "espelho",
-   "registros": 16828,
-   "bytes": 22570584,
-   "sha256": "4448d188b3c751fa1675944d2f4b1f2b93026434662bc82b2d888515923ec110"
+   "registros": 16819,
+   "bytes": 22564019,
+   "sha256": "b2496f44d77fe7ea5f685aaeef9a2316344f3fbffdeb9102af1e076a048d7841"
   },
   "slavery": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "espelho",
-   "registros": 495,
-   "bytes": 149285,
-   "sha256": "e59ca3f40eed6b558c1af3fd8be6e46fc2f88368c857ce46b5f0a4967b600c37"
+   "registros": 493,
+   "bytes": 148468,
+   "sha256": "a57ae5c8886398dec6b20e5e5fa74f4a4d1a9209677d9205b4a0c315a301ec9b"
   },
   "tcu": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "espelho",
    "registros": 736,
    "bytes": 384477,
-   "sha256": "c85ff2b0d9d80030c25d66d2a564fa240954bb1e4783f5004ad7a80b672e672a"
+   "sha256": "4c797f70c147f218409398fa9a6437a0c81d137286927075b0cfaee01d441c1f"
   },
   "bcb": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "espelho",
    "registros": 310,
    "bytes": 69455,
-   "sha256": "dfe6e06f94e0316eb8a6b74df0719412d45431fa3d9a7d4e378c38650a167091"
+   "sha256": "1c03af01397e79b5a0409136b5963a7b131b56ff6b2b8be4b78eab96862b4805"
   },
   "pep": {
-   "carregado_em": "2026-12-24",
+   "carregado_em": "2026-12-25",
    "origem": "espelho",
    "registros": 106390,
    "bytes": 24674799,
