@@ -3749,5 +3749,13 @@
     "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
    }
   ]
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "12:33",
+  "novos": 0,
+  "removidos": 15,
+  "total": 53866,
+  "nomes": []
  }
 ]
