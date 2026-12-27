@@ -3757,5 +3757,29 @@
   "removidos": 15,
   "total": 53866,
   "nomes": []
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "12:55",
+  "novos": 3,
+  "removidos": 3,
+  "total": 53866,
+  "nomes": [
+   {
+    "n": "A. P. MOLLER MAERSK A/S",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "TRC TABORDA RECUPERACAO DE CREDITO S/S LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "MAERSK SUPPLY SERVICE - APOIO MARITIMO LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   }
+  ]
  }
 ]
