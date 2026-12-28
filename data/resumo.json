@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-27T12:55:30-03:00",
- "gerado_em_br": "27/12/2026 as 12:55",
+ "gerado_em": "2026-12-28T16:51:09-03:00",
+ "gerado_em_br": "28/12/2026 as 16:51",
  "total": 53866,
  "por_fonte": {
   "ofac": 19635,
@@ -13,36 +13,10 @@
   "ofacns": 393,
   "uk": 6478
  },
- "novos_total": 3,
- "removidos_total": 3,
- "novos": [
-  {
-   "n": "A. P. MOLLER MAERSK A/S",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-FUoLkKGrwnk2WhAGNuwBzF"
-  },
-  {
-   "n": "TRC TABORDA RECUPERACAO DE CREDITO S/S LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-UKH7A6AZStXZ6ByxyzZDG4"
-  },
-  {
-   "n": "MAERSK SUPPLY SERVICE - APOIO MARITIMO LTDA",
-   "f": "ceis",
-   "t": "entidade",
-   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
-   "i": "ceis-NK-cHBBMhD4iVUoLFqgKF7DsN"
-  }
- ],
- "removidos": [
-  "ceis-br-ceis-1a239c104d67ef9c56fb9964ea36e0af",
-  "ceis-br-ceis-642fdb4f71dc8f5642e0b3da618cad84",
-  "ceis-br-ceis-9a83d432d3be806d1da4237cc37a97ce"
- ],
+ "novos_total": 0,
+ "removidos_total": 0,
+ "novos": [],
+ "removidos": [],
  "tamanho_fontes_bytes": {
   "ofac": 29717514,
   "un": 2186710,
@@ -51,70 +25,70 @@
  "primeira_carga": false,
  "fontes_info": {
   "ofac": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "oficial",
    "registros": 19635,
    "bytes": 29717514,
    "sha256": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873"
   },
   "un": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "oficial",
    "registros": 1008,
    "bytes": 2186710,
    "sha256": "b8ed77af6f086825b3864fe3e6061202014d6e15c2660cb4d9d6e489044d85e5"
   },
   "eu": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "oficial",
    "registros": 8009,
    "bytes": 32532294,
    "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a"
   },
   "ofacns": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "oficial",
    "registros": 393,
    "bytes": 1078429,
    "sha256": "723ed2bb72f22e906ab307504339f3c08fdd49e536842720ee0e30ebf577d054"
   },
   "uk": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "oficial",
    "registros": 6478,
    "bytes": 22310514,
    "sha256": "47e22a93a4c0a02212d40941bd51278aca307fc8b91b6397f925455a66f41fc0"
   },
   "ceis": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "espelho",
    "registros": 16804,
    "bytes": 22565310,
-   "sha256": "cbb74b36d3b315c4557f141cdc5a61f9f02575b531e4261f590d87e4e78bff8f"
+   "sha256": "7e2bd7a2c1b3532203d6a3a5e78aecb274b3fb48b232229e1cbcca932ab66e03"
   },
   "slavery": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "espelho",
    "registros": 493,
    "bytes": 148468,
    "sha256": "a57ae5c8886398dec6b20e5e5fa74f4a4d1a9209677d9205b4a0c315a301ec9b"
   },
   "tcu": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "espelho",
    "registros": 736,
    "bytes": 384477,
-   "sha256": "f931899586ea698f94fbc9ae5e0843e14056c5341219b2e79d68cd72025a2177"
+   "sha256": "55c56fd847881e1d93a7580a9506d29d84b910c6fffed0e7ab6b0f87653c9e24"
   },
   "bcb": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "espelho",
    "registros": 310,
    "bytes": 69455,
-   "sha256": "92661e74a684ac23bc2f3a35a8e3a22f3679d24197cdd742c97e74e425785af9"
+   "sha256": "e83d20e1d40f02e42cd1af64270b53b5ee662f25832b662e8bec0a6a3bff612c"
   },
   "pep": {
-   "carregado_em": "2026-12-27",
+   "carregado_em": "2026-12-28",
    "origem": "espelho",
    "registros": 106390,
    "bytes": 24674799,
