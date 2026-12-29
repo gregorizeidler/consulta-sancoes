@@ -843,5 +843,28 @@
   "zip_sha256": "18ddf8ec0d77b7c9ac159c0e8316300ad08a505c881e71db4c5370171822367d",
   "hash_anterior": "9aa3a51ecc381ca035d74270fb887e11574767a90356cf4a89b32261eb883ec3",
   "cadeia_hash": "cda62e75fe6774bfdd74e10eb05f9fc639286bac8b59963443f702d9c3b9dff2"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "13:58",
+  "total": 53835,
+  "por_fonte": {
+   "ofac": 19635,
+   "un": 1008,
+   "eu": 8009,
+   "ceis": 16776,
+   "slavery": 493,
+   "tcu": 732,
+   "bcb": 311,
+   "ofacns": 393,
+   "uk": 6478
+  },
+  "csv_nome": "sancoes-ofac-onu-ue-2026-12-29.csv",
+  "csv_bytes": 13740888,
+  "csv_sha256": "7667e670b7f7f723e6e5f864dfdfcaf9a670b03c3a73da94fb17f2e043593fa7",
+  "indice_sha256": "9a897ea4191f72f9eb2c8b6706bc39af6f4122d63e0bd50054ca9f6c1de5bc46",
+  "zip_sha256": "0aab7d5b8581542e5e2177dbfc35fa5ee303dd122f3e9b5b33af2139f27eca79",
+  "hash_anterior": "cda62e75fe6774bfdd74e10eb05f9fc639286bac8b59963443f702d9c3b9dff2",
+  "cadeia_hash": "194368f51c9a3f33c662b2c67d959950a9f40b9690f29af42bd344af6138464a"
  }
 ]

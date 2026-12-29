@@ -3789,5 +3789,74 @@
   "removidos": 0,
   "total": 53866,
   "nomes": []
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "13:58",
+  "novos": 12,
+  "removidos": 43,
+  "total": 53835,
+  "nomes": [
+   {
+    "n": "TRANSPATOS LOGISTICA LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "Infinity Ar Ltda (Viviane Carlos da Silva Marques)",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "ENGEFLEX LTDA (antiga ENGEFLEX EIRELI - EPP",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "L M PEREIRA LICITA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "LAUNDRY TECH EQUIPAMENTOS PARA LAVANDERIAS INDUSTRIAIS LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "POLLENLAB EXPERIENCIAS DIGITAIS LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "AGILVIX TERCEIRIZAÇÕES LTDA (antiga AGILVIX TERCEIRIZAÇÕES EIRELI - EPP",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "KOALA UTILIDADES LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "CONSTRUTORA LUNNA E SERVIÇOS LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "DNS ENGENHARIA LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "PHOENIX COMERCIO E SERVICOS DE LIMPEZA LTDA -",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "MARCIO MILIONI",
+    "f": "bcb",
+    "p": "BCB - Pessoas Inabilitadas"
+   }
+  ]
  }
 ]

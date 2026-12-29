@@ -1,22 +1,151 @@
 {
- "gerado_em": "2026-12-28T16:51:09-03:00",
- "gerado_em_br": "28/12/2026 as 16:51",
- "total": 53866,
+ "gerado_em": "2026-12-29T13:58:58-03:00",
+ "gerado_em_br": "29/12/2026 as 13:58",
+ "total": 53835,
  "por_fonte": {
   "ofac": 19635,
   "un": 1008,
   "eu": 8009,
-  "ceis": 16804,
+  "ceis": 16776,
   "slavery": 493,
-  "tcu": 736,
-  "bcb": 310,
+  "tcu": 732,
+  "bcb": 311,
   "ofacns": 393,
   "uk": 6478
  },
- "novos_total": 0,
- "removidos_total": 0,
- "novos": [],
- "removidos": [],
+ "novos_total": 12,
+ "removidos_total": 43,
+ "novos": [
+  {
+   "n": "TRANSPATOS LOGISTICA LTDA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-03f53ca5924ff85106b2a3e95eed87d1"
+  },
+  {
+   "n": "Infinity Ar Ltda (Viviane Carlos da Silva Marques)",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-2fb5b87ee266a73137b16e3bd211eb76"
+  },
+  {
+   "n": "ENGEFLEX LTDA (antiga ENGEFLEX EIRELI - EPP",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-3b209a3fc278ce4361320c83895a0464"
+  },
+  {
+   "n": "L M PEREIRA LICITA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-3e313433f0eab15718c48443fed7738c"
+  },
+  {
+   "n": "LAUNDRY TECH EQUIPAMENTOS PARA LAVANDERIAS INDUSTRIAIS LTDA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-42e4fefe89913b6a7dc8450f4863e5c2"
+  },
+  {
+   "n": "POLLENLAB EXPERIENCIAS DIGITAIS LTDA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-7f0e2b38677b327f5de056b62c65b577"
+  },
+  {
+   "n": "AGILVIX TERCEIRIZAÇÕES LTDA (antiga AGILVIX TERCEIRIZAÇÕES EIRELI - EPP",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-ca0cd1354594d458454bbd7b9e6e6cde"
+  },
+  {
+   "n": "KOALA UTILIDADES LTDA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-d3557efd4d3b05f37b3cd37b0d101d5a"
+  },
+  {
+   "n": "CONSTRUTORA LUNNA E SERVIÇOS LTDA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-dc7939eec82bf947d959a0631040d76f"
+  },
+  {
+   "n": "DNS ENGENHARIA LTDA",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-de4686da2e662092413db07749bc1c77"
+  },
+  {
+   "n": "PHOENIX COMERCIO E SERVICOS DE LIMPEZA LTDA -",
+   "f": "ceis",
+   "t": "entidade",
+   "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)",
+   "i": "ceis-br-ceis-f05de1f93c0fbb5b88b32d0f990a3946"
+  },
+  {
+   "n": "MARCIO MILIONI",
+   "f": "bcb",
+   "t": "pessoa",
+   "p": "BCB - Pessoas Inabilitadas",
+   "i": "bcb-br-cpf-185-058"
+  }
+ ],
+ "removidos": [
+  "ceis-br-ceis-01c8f7a1015e019056db2bd5f04400d9",
+  "ceis-br-ceis-04b474b5b4a70fd5c83cea7380d087b5",
+  "ceis-br-ceis-1387393798f00f1e4ddfe1e00c749bbf",
+  "ceis-br-ceis-189e8fab50fffc7c9bc884e08a616f02",
+  "ceis-br-ceis-1cdfd21653b99521910378bdeec2b66e",
+  "ceis-br-ceis-27e21314e5b6627b49b96a966d304674",
+  "ceis-br-ceis-2ed37d3f4ccbfccf3bb25f05cd65fdb1",
+  "ceis-br-ceis-402e43b3dad0a5bb62635fae4c48c011",
+  "ceis-br-ceis-42196ecd1ad46d9e620fd70792a2901c",
+  "ceis-br-ceis-48531f051c80742e5645b3d164ce077a",
+  "ceis-br-ceis-50947ced6623e452ec04838572b93133",
+  "ceis-br-ceis-609a1d5794062f8293018768b1722c06",
+  "ceis-br-ceis-60da0ad74a4f08b6dd1001be1e042a41",
+  "ceis-br-ceis-6197d12014191319a1b2d39f8f6d620f",
+  "ceis-br-ceis-69298b0f67b76049b172d980f778e0a4",
+  "ceis-br-ceis-6bfecf3c01e6aa970382616094e72df8",
+  "ceis-br-ceis-6c348c7954b15a687ee19ea4e65455ac",
+  "ceis-br-ceis-701b61f3d102d32eb45625da95b23350",
+  "ceis-br-ceis-710094cef97e03fd55aa20236bb76ac3",
+  "ceis-br-ceis-7633634ae8609f711e92f25300f652a2",
+  "ceis-br-ceis-770cf01b9a3f647ee74c6958a69f835d",
+  "ceis-br-ceis-87b04a1249cf7c0cc222cf20a80aa6ca",
+  "ceis-br-ceis-923ca7b600c89a6eb74566b7262bf0af",
+  "ceis-br-ceis-95d99bac731dbebc7fad15db4c40ac67",
+  "ceis-br-ceis-a29eb3ad00daba2ec595455becbefd3e",
+  "ceis-br-ceis-aba224ed7e12ff233d13872b0b9692de",
+  "ceis-br-ceis-b2feae72784c8900a76bcec47bf70f8f",
+  "ceis-br-ceis-b98ee93cb608cb9ff67cffb29d2b7bb7",
+  "ceis-br-ceis-c4100c45603e028ddf42e1a73233cd08",
+  "ceis-br-ceis-c60028f59b0a4c80f8c297d635268117",
+  "ceis-br-ceis-c87050cdfc22ff34e4f5eda11d91f195",
+  "ceis-br-ceis-cb9e1f87fc84f88af5c775e93f8f26a2",
+  "ceis-br-ceis-d81226d6eb72e5c56702c213cc710580",
+  "ceis-br-ceis-d833b14afa00be33b25c762b9b3102db",
+  "ceis-br-ceis-e7721ef37a2ef13ce7ff543819ab21a6",
+  "ceis-br-ceis-ee86533e9369cb149e5cb432363e093f",
+  "ceis-br-ceis-f1d077190588c9b72b65105a291b586f",
+  "ceis-br-ceis-f56ea1dda390116a8dc1f53851085cbb",
+  "ceis-br-ceis-f7be233730860375ecba1ce5ee5f3420",
+  "tcu-br-cnpj-04456669000143",
+  "tcu-br-cnpj-09647682000101",
+  "tcu-br-cnpj-10757841000100",
+  "tcu-br-cpf-55039456700"
+ ],
  "tamanho_fontes_bytes": {
   "ofac": 29717514,
   "un": 2186710,
@@ -25,74 +154,74 @@
  "primeira_carga": false,
  "fontes_info": {
   "ofac": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "oficial",
    "registros": 19635,
    "bytes": 29717514,
    "sha256": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873"
   },
   "un": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "oficial",
    "registros": 1008,
    "bytes": 2186710,
-   "sha256": "b8ed77af6f086825b3864fe3e6061202014d6e15c2660cb4d9d6e489044d85e5"
+   "sha256": "49e80c7d7242ea8b9145f6706d2dc4323489622f125826289678ae1157c58fb0"
   },
   "eu": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "oficial",
    "registros": 8009,
    "bytes": 32532294,
    "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a"
   },
   "ofacns": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "oficial",
    "registros": 393,
    "bytes": 1078429,
    "sha256": "723ed2bb72f22e906ab307504339f3c08fdd49e536842720ee0e30ebf577d054"
   },
   "uk": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "oficial",
    "registros": 6478,
    "bytes": 22310514,
    "sha256": "47e22a93a4c0a02212d40941bd51278aca307fc8b91b6397f925455a66f41fc0"
   },
   "ceis": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "espelho",
-   "registros": 16804,
-   "bytes": 22565310,
-   "sha256": "7e2bd7a2c1b3532203d6a3a5e78aecb274b3fb48b232229e1cbcca932ab66e03"
+   "registros": 16776,
+   "bytes": 22540786,
+   "sha256": "ad9513d402f94683f1d5609d85ad6b588df483d4a9698b74cc92ad481df5b19a"
   },
   "slavery": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "espelho",
    "registros": 493,
    "bytes": 148468,
    "sha256": "a57ae5c8886398dec6b20e5e5fa74f4a4d1a9209677d9205b4a0c315a301ec9b"
   },
   "tcu": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "espelho",
-   "registros": 736,
-   "bytes": 384477,
-   "sha256": "55c56fd847881e1d93a7580a9506d29d84b910c6fffed0e7ab6b0f87653c9e24"
+   "registros": 732,
+   "bytes": 382936,
+   "sha256": "a68e1dbda873d2e8db2e6e18dcb1ce06dd232ce8a51a36bfee40afb5ee781d69"
   },
   "bcb": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "espelho",
-   "registros": 310,
-   "bytes": 69455,
-   "sha256": "e83d20e1d40f02e42cd1af64270b53b5ee662f25832b662e8bec0a6a3bff612c"
+   "registros": 311,
+   "bytes": 69667,
+   "sha256": "901e03b8cdd41471306b4ae75d8fc9b9fb91c9296a0dd6f34c0353a56c28f312"
   },
   "pep": {
-   "carregado_em": "2026-12-28",
+   "carregado_em": "2026-12-29",
    "origem": "espelho",
-   "registros": 106390,
-   "bytes": 24674799,
-   "sha256": "484d8efd7e009159f4d06f656f94b11a9f450bc3845619c19ad784896faf284a"
+   "registros": 106385,
+   "bytes": 24673625,
+   "sha256": "49dcbbe3d743c94ad9dc11151dbdc45858514deb3bd407e28fa505b50f6fb145"
   }
  },
  "avisos": []
