@@ -3992,5 +3992,99 @@
     "p": "TCU - Pessoas Inabilitadas"
    }
   ]
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "14:00",
+  "novos": 17,
+  "removidos": 23,
+  "total": 53843,
+  "nomes": [
+   {
+    "n": "VERNIZE COMERCIAL LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "57.200.023 PAMELA ELISIANO RODRIGUES MOREIRA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "VAROTO INTEGRADA LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "FABIANO ANTONIO VILACA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "JMS Comércio de Gás LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "CLEBERSON DOMINGUES SANTOS",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "LYSSA INTIMATES, COMERCIO, REALIZACOES E REPRESENTACOES LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "NSA SOLUCOES LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "PEGASUS ATACADISTA LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "BEMED COMÉRCIO ATACADISTA DE PRODUTOS DE HIGIENE PESSOAL LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "66.788.677 YASMIN BATISTA DOS SANTOS",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "SIMONE KACIANO DE ARAUJO LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "CASA DE MOVEIS E DECORACAO LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "BRASIL COMERCIO E SERVICOS LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "Multipilar Equipamentos Industriais Ltda-Me",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "FAMA CONSTRUCOES INCORPORACAO E REFORMAS PREDIAIS LTDA",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   },
+   {
+    "n": "ALEXSANDRO DE SOUZA SANTOS",
+    "f": "ceis",
+    "p": "CEIS - Empresas Inidôneas e Suspensas (CGU)"
+   }
+  ]
  }
 ]
